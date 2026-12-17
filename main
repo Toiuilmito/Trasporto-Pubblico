@@ -1,0 +1,24 @@
+//librerie
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+#include <pthread.h>
+#include <semaphore.h>
+#include <unistd.h>
+
+// stazione 
+int  stazione_init();              // mutex, semafori, stato condiviso (con gestione errori)
+void stazione_destroy();           // pthread_mutex_destroy, sem_destroy
+int  crea_thread_autobus();        // pthread_create degli autobus (controlla errori)
+int  crea_thread_passeggeri();     // pthread_create dei passeggeri (controlla errori)
+void attendi_thread();             // pthread_join di tutti i thread
+void termina_simulazione();        // segnale di stop e sblocco dei thread in attesa
+
+//main
+
+int main(){
+
+}
+
