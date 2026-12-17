@@ -1,2 +1,1 @@
-# Trasporto-Pubblico
 Gruppo TPSIT
